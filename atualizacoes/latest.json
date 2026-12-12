@@ -1,0 +1,73 @@
+{
+ "app": "guia-do-exilado-fundido",
+ "version": "0.9.5",
+ "notes": "Canal de atualizações no PoE2Tool: Verificar agora baixa só o pacotinho e atualiza sozinho.",
+ "patch": {
+  "file": "guia-do-exilado-fundido-atualizacao-v0.9.5.zip",
+  "from": "0.9.4",
+  "size": 29218136,
+  "sha256": "50b59d39b78c62d4a824f9375617522407c465e2ad2acdcc038d18a3152ba5a4",
+  "parts": [
+   {
+    "path": "atualizacoes/v0.9.5/parte-001.b64.txt",
+    "size": 2500000,
+    "sha256": "215ec8eb08dd77d9b509cc6104329c4cc4b39088dc795c6336594290923d1abf"
+   },
+   {
+    "path": "atualizacoes/v0.9.5/parte-002.b64.txt",
+    "size": 2500000,
+    "sha256": "ce616b46665843591957764f57625aed05134551198cc006e4872cb9959ebdca"
+   },
+   {
+    "path": "atualizacoes/v0.9.5/parte-003.b64.txt",
+    "size": 2500000,
+    "sha256": "dd803ea3766f4fba631bcb00ccb3e46def379625e26056f4ae118fb54e348470"
+   },
+   {
+    "path": "atualizacoes/v0.9.5/parte-004.b64.txt",
+    "size": 2500000,
+    "sha256": "81c5e52810d2d1f0ed0eca7ea8c03e0b5aba969800d76c54a394ffc3b8dae681"
+   },
+   {
+    "path": "atualizacoes/v0.9.5/parte-005.b64.txt",
+    "size": 2500000,
+    "sha256": "95cb982e1bd4c1174fb2fee6f9e63104a0f3ab54c179cf33b2668fb311223bbe"
+   },
+   {
+    "path": "atualizacoes/v0.9.5/parte-006.b64.txt",
+    "size": 2500000,
+    "sha256": "23c636b839748c959368077df44f53e969ff24b95f29fe08b00eb40b96972539"
+   },
+   {
+    "path": "atualizacoes/v0.9.5/parte-007.b64.txt",
+    "size": 2500000,
+    "sha256": "60adf24fe0a343a94efd01fbe558c6c6f9d4cc0271331311f82b8c15db558ab8"
+   },
+   {
+    "path": "atualizacoes/v0.9.5/parte-008.b64.txt",
+    "size": 2500000,
+    "sha256": "7e63d5f1547e7e3931163c8900881027f8773d99c673e1093b193ee50f7c4707"
+   },
+   {
+    "path": "atualizacoes/v0.9.5/parte-009.b64.txt",
+    "size": 2500000,
+    "sha256": "11491d5498612d86f2c8f03601bd5b55030067d0ffd249284aef6b43da5eb1be"
+   },
+   {
+    "path": "atualizacoes/v0.9.5/parte-010.b64.txt",
+    "size": 2500000,
+    "sha256": "01ce5f4db88b2a12bdc624f3c323aaf520ed5ffaab5da25b78ef99ed771d9758"
+   },
+   {
+    "path": "atualizacoes/v0.9.5/parte-011.b64.txt",
+    "size": 2500000,
+    "sha256": "bbad007aad53e0fd09c06be4b81ca3ab57a392dce4796ced3e6fa476c64854fe"
+   },
+   {
+    "path": "atualizacoes/v0.9.5/parte-012.b64.txt",
+    "size": 1718136,
+    "sha256": "285c83dda74804a856e831555430b85fee5d812371c9d6e663fe7ca8d89f0617"
+   }
+  ]
+ }
+}
