@@ -1,77 +1,77 @@
 {
  "app": "guia-do-exilado-fundido",
- "version": "0.10.1",
- "notes": "Atualização side-by-side (pasta não importa), QA completo e App mais visual/interativo",
+ "version": "0.10.2",
+ "notes": "Atualizador híbrido: versões novas na pasta versions dentro da pasta do App, com fallback automático para a pasta de dados se a pasta estiver bloqueada.",
  "patch": {
-  "file": "guia-do-exilado-fundido-atualizacao-v0.10.1.zip",
-  "from": "0.10.0",
-  "size": 29871495,
-  "sha256": "19253ed6c9988c3939ff4fa0af2874861a7c05492abd701689dd9be439b8a3bc",
+  "file": "guia-do-exilado-fundido-atualizacao-v0.10.2.zip",
+  "from": "0.10.1",
+  "size": 29872560,
+  "sha256": "23f11e24ed34e4e533fe25b0f3d66b2382786baa043988a6d1ad0414db08700f",
   "parts": [
    {
-    "path": "atualizacoes/v0.10.1/parte-001.b64.txt",
+    "path": "atualizacoes/v0.10.2/parte-001.b64.txt",
     "size": 2400000,
-    "sha256": "cc5f0a14f02813db03ed72933d3e7c00bbb75f158b4323353681146d73634846"
+    "sha256": "51ca924f68c79277d4433586ed46aea052a0dca773f32b0741306d9cd108792a"
    },
    {
-    "path": "atualizacoes/v0.10.1/parte-002.b64.txt",
+    "path": "atualizacoes/v0.10.2/parte-002.b64.txt",
     "size": 2400000,
-    "sha256": "53907dd642f53d1311c1f3e6887278813609183f27e68c553ae61e23cab27bc1"
+    "sha256": "6cc41038a35ca0ac271ebfa185470c7a1f45e74b24b8ef4296ec2d48f00afe87"
    },
    {
-    "path": "atualizacoes/v0.10.1/parte-003.b64.txt",
+    "path": "atualizacoes/v0.10.2/parte-003.b64.txt",
     "size": 2400000,
-    "sha256": "bd6195282a2fc1494a4f3b7dd69e3d8c8c09dc1a12c94875eaff2c7cff95a8ea"
+    "sha256": "4404cc311440be95759532837f66445e4a738608f94aa562a28cda081ec6552c"
    },
    {
-    "path": "atualizacoes/v0.10.1/parte-004.b64.txt",
+    "path": "atualizacoes/v0.10.2/parte-004.b64.txt",
     "size": 2400000,
-    "sha256": "9599bea6ef6e2aec6c830852f20584c94e31d9ff2a751ab0046ed26f32c03891"
+    "sha256": "e646479aeacd1b71783b12fd84d7cc509bc4f45d559d730173ab7adea3a0eb2c"
    },
    {
-    "path": "atualizacoes/v0.10.1/parte-005.b64.txt",
+    "path": "atualizacoes/v0.10.2/parte-005.b64.txt",
     "size": 2400000,
-    "sha256": "80c9dcf036baf0e82f7dd8a3a9cfe2c56710350e2f0d179c9272b31a80e58110"
+    "sha256": "8b586679b53b5bf4f45ca4df9fe7b393b74b54fdaf911f85dec65d3ed7ab6e97"
    },
    {
-    "path": "atualizacoes/v0.10.1/parte-006.b64.txt",
+    "path": "atualizacoes/v0.10.2/parte-006.b64.txt",
     "size": 2400000,
-    "sha256": "a6c7455cde138855babefe951350af37e127f7286449bcc6274b9823fc35c3f9"
+    "sha256": "508b58df0881864f8f12299854b4eb38e1549ecbbabc2aae31c8f4312963c958"
    },
    {
-    "path": "atualizacoes/v0.10.1/parte-007.b64.txt",
+    "path": "atualizacoes/v0.10.2/parte-007.b64.txt",
     "size": 2400000,
-    "sha256": "ac13fccf8dadbd126521356cb10e79d64beca78ce1da633d8b44f4d2297b0663"
+    "sha256": "1f65be3e2a17f8e572a8406aefc0d0cf26c3ed95fe825fb6a5e5c0b8004d99c7"
    },
    {
-    "path": "atualizacoes/v0.10.1/parte-008.b64.txt",
+    "path": "atualizacoes/v0.10.2/parte-008.b64.txt",
     "size": 2400000,
-    "sha256": "8428188f048868acfaf060f2502340d6fd7e202a125e45ef8ffdc1d86301aa5c"
+    "sha256": "0146c71574dc0b8e132fce4ee7df21560488826545e0dd0a4b58f838f514dcbd"
    },
    {
-    "path": "atualizacoes/v0.10.1/parte-009.b64.txt",
+    "path": "atualizacoes/v0.10.2/parte-009.b64.txt",
     "size": 2400000,
-    "sha256": "2e51186af4b79d2daf7c09b61174538cacdb72bd024237f4f0c44cd67faa0a81"
+    "sha256": "4058684cd7c88b69383a0e2bcce07452bbbfeb77a12cb63c1fa8fde4831b8aee"
    },
    {
-    "path": "atualizacoes/v0.10.1/parte-010.b64.txt",
+    "path": "atualizacoes/v0.10.2/parte-010.b64.txt",
     "size": 2400000,
-    "sha256": "c886470784ec93da666db2bef0c1c3f617ce691d84553a57cc3417389aa75c5b"
+    "sha256": "f21ec77b28ad8c24cca0dace9601c17fbb1830b5292ace49788d1eca0f0be63e"
    },
    {
-    "path": "atualizacoes/v0.10.1/parte-011.b64.txt",
+    "path": "atualizacoes/v0.10.2/parte-011.b64.txt",
     "size": 2400000,
-    "sha256": "7b07689dccc4c8e63b141ec7b68a0654891adf0ae9a084e3f3e9d17a35e1f091"
+    "sha256": "0f164e4098a5cb16f2901c4a33ef2d58a192d4c40312ec34dc161e3b2bdb3d92"
    },
    {
-    "path": "atualizacoes/v0.10.1/parte-012.b64.txt",
+    "path": "atualizacoes/v0.10.2/parte-012.b64.txt",
     "size": 2400000,
-    "sha256": "9f285234094480d15d41bb805b44f6b4f6dceb5927c193aa0e0d404e79b1942a"
+    "sha256": "3d4a00bd970396ea0fe8236c2a38ea6b4b3e6198ce809a21802608d196c871d5"
    },
    {
-    "path": "atualizacoes/v0.10.1/parte-013.b64.txt",
-    "size": 1071495,
-    "sha256": "6a0b2c5dc87f0daa57f6d70d82a5e48faa399569755c84cadf1badace2fbe14d"
+    "path": "atualizacoes/v0.10.2/parte-013.b64.txt",
+    "size": 1072560,
+    "sha256": "b7e558076c3cbbecf8473b1fb08dd31cfd4e03bbaeb043741ed1b98f5e62a81b"
    }
   ]
  }
